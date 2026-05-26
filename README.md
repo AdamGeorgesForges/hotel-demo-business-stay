@@ -80,3 +80,6 @@ Live demo: **https://hotel-demo-business-stay.pages.dev**
 ## Repository
 
 https://github.com/AdamGeorgesForges/hotel-demo-business-stay
+
+<!-- Build trigger: Tue May 26 06:57:23 PM UTC 2026 -->
+

@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Project Name
 
-## Getting Started
+**The Meridian Houston** — A modern business hotel website prototype.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Purpose
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project is a hospitality website concept built to demonstrate responsive design, business traveler UX, corporate booking flows, and WordPress-ready section architecture for independent hotel opportunities.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> ⚠️ **Status:** Prototype / frontend demo. Not a completed client WordPress project.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Hotel Brand Concept
 
-To learn more about Next.js, take a look at the following resources:
+- **Name:** The Meridian Houston
+- **Location:** 1200 Louisiana St, Downtown Houston, TX 77002
+- **Tagline:** "Engineered for the efficient traveler"
+- **Vibe:** Modern, professional, efficient, data-driven
+- **Target guest:** Business travelers, corporate bookers, conference attendees, frequent-flyer road warriors
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- **Next.js 16** (App Router, TypeScript)
+- **React 19**
+- **Tailwind CSS v4**
+- **Framer Motion** (subtle entrance animations)
+- **Lucide React** (icon library)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Sections Included
+
+| Section | Description |
+|---|---|
+| Navigation | Fixed sticky nav with phone, CTA |
+| Hero | Full-screen cinematic hero with city views and dual CTA |
+| Booking Bar | Check-in / check-out / guests / corporate code fields |
+| Stats Bar | Key metrics: rating, meeting rooms, F&B outlets |
+| Rooms & Suites | 4 room types: Executive King, Double Business, Executive Suite, Boardroom Suite |
+| Business Amenities | 6 business features: meeting rooms, Wi-Fi, business center, shuttle, lounge, corporate programs |
+| Dining | 3 outlets: The Reserve (steakhouse), Grounds Cafe, The Perch rooftop bar |
+| Location | Downtown grid with transit, airport, convention center distances |
+| Meeting & Events CTA | Meeting space callout with 4 venue cards |
+| Testimonial | Single guest quote |
+| Footer | Contact, address, social, navigation |
+
+---
+
+## WordPress Implementation Path
+
+This prototype can be converted into WordPress using:
+
+- **Custom WordPress theme** — Full control, theme development required
+- **Gutenberg block-based sections** — Reusable content blocks for rooms, amenities, meeting spaces
+- **Elementor or Bricks** — Visual page builder with corporate booking form integration
+- **Headless WordPress + Next.js frontend** — WordPress as CMS, Next.js as frontend
+
+**Editable areas for hotel staff:**
+- Room types, descriptions, pricing, images
+- Meeting room configs, capacities, equipment lists
+- Dining outlets, hours, menus
+- Business amenity details
+- Corporate rate program info
+
+**Booking functionality:**
+Connect through the hotel's existing PMS (Opera, Mews, Cloudbeds), integrated booking widget (SiteMinder, Little Hotelier), or corporate reservation system.
+
+---
+
+## Deployment
+
+Live demo: **https://hotel-demo-business-stay.pages.dev**
+
+---
+
+## Repository
+
+https://github.com/AdamGeorgesForges/hotel-demo-business-stay

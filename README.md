@@ -1,85 +1,43 @@
 # Project Name
 
-**The Meridian Houston** — A modern business hotel website prototype.
-
----
+This is a modern hospitality website prototype built to demonstrate responsive design, hotel UX, branding direction, and WordPress-ready frontend architecture.
 
 ## Purpose
 
-This project is a hospitality website concept built to demonstrate responsive design, business traveler UX, corporate booking flows, and WordPress-ready section architecture for independent hotel opportunities.
+This project is part of a hospitality website demo portfolio for independent hotel website opportunities.
 
-> ⚠️ **Status:** Prototype / frontend demo. Not a completed client WordPress project.
+## Live Demo
 
----
-
-## Hotel Brand Concept
-
-- **Name:** The Meridian Houston
-- **Location:** 1200 Louisiana St, Downtown Houston, TX 77002
-- **Tagline:** "Engineered for the efficient traveler"
-- **Vibe:** Modern, professional, efficient, data-driven
-- **Target guest:** Business travelers, corporate bookers, conference attendees, frequent-flyer road warriors
-
----
+**[https://hotel-demo-business-stay.pages.dev](https://hotel-demo-business-stay.pages.dev)**
 
 ## Tech Stack
 
-- **Next.js 16** (App Router, TypeScript)
-- **React 19**
-- **Tailwind CSS v4**
-- **Framer Motion** (subtle entrance animations)
-- **Lucide React** (icon library)
-
----
-
-## Sections Included
-
-| Section | Description |
-|---|---|
-| Navigation | Fixed sticky nav with phone, CTA |
-| Hero | Full-screen cinematic hero with city views and dual CTA |
-| Booking Bar | Check-in / check-out / guests / corporate code fields |
-| Stats Bar | Key metrics: rating, meeting rooms, F&B outlets |
-| Rooms & Suites | 4 room types: Executive King, Double Business, Executive Suite, Boardroom Suite |
-| Business Amenities | 6 business features: meeting rooms, Wi-Fi, business center, shuttle, lounge, corporate programs |
-| Dining | 3 outlets: The Reserve (steakhouse), Grounds Cafe, The Perch rooftop bar |
-| Location | Downtown grid with transit, airport, convention center distances |
-| Meeting & Events CTA | Meeting space callout with 4 venue cards |
-| Testimonial | Single guest quote |
-| Footer | Contact, address, social, navigation |
-
----
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- ShadCN UI
+- Radix UI
+- Framer Motion
 
 ## WordPress Implementation Path
 
 This prototype can be converted into WordPress using:
 
-- **Custom WordPress theme** — Full control, theme development required
-- **Gutenberg block-based sections** — Reusable content blocks for rooms, amenities, meeting spaces
-- **Elementor or Bricks** — Visual page builder with corporate booking form integration
-- **Headless WordPress + Next.js frontend** — WordPress as CMS, Next.js as frontend
+- A custom WordPress theme
+- Gutenberg block-based sections
+- Elementor or Bricks
+- Headless WordPress with a Next.js frontend
 
-**Editable areas for hotel staff:**
-- Room types, descriptions, pricing, images
-- Meeting room configs, capacities, equipment lists
-- Dining outlets, hours, menus
-- Business amenity details
-- Corporate rate program info
+Editable areas would include rooms, amenities, gallery images, offers, local experiences, testimonials, and contact/location information.
 
-**Booking functionality:**
-Connect through the hotel's existing PMS (Opera, Mews, Cloudbeds), integrated booking widget (SiteMinder, Little Hotelier), or corporate reservation system.
-
----
+Booking functionality can be connected through the hotel's existing booking engine, PMS, embedded booking widget, or third-party reservation system.
 
 ## Deployment
 
-Live demo: **https://hotel-demo-business-stay.pages.dev**
+Live demo: https://hotel-demo-business-stay.pages.dev
 
----
+## Status
 
-## Repository
-
-https://github.com/AdamGeorgesForges/hotel-demo-business-stay
-
-<!-- Build trigger: Tue May 26 06:57:23 PM UTC 2026 -->
+Prototype/demo. Not represented as completed client work.
 
